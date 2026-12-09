@@ -1,6 +1,6 @@
 <a name="english"></a>
 
-<h3 align="center">Mikalai Kryvusha 👋<br><br>aka KOT KRINIK · Кот Криник</h3>
+<h3 align="center">Mikalai Kryvusha 👋<br><br><small>aka KOT KRINIK · Кот Криник</small></h3>
 <br>
 
 <p align="center">
@@ -63,7 +63,7 @@
 
 <a name="russian"></a>
 
-<h3 align="center">Николай Кривуша 👋<br><br>aka KOT KRINIK · Кот Криник</h3>
+<h3 align="center">Николай Кривуша 👋<br><br><small>aka KOT KRINIK · Кот Криник</small></h3>
 <br>
 
 <p align="center">
