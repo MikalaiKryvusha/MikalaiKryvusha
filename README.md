@@ -16,6 +16,12 @@
   <i>Engineer · DIY Hobbyist Enthusiast · Philosopher · Author · Archer · Healthy Lifestyle Activist</i>
 </p>
 
+<p align="center">
+  <img src="assets/contribute-en.svg" alt="My projects need your help!"><br>
+  Pull requests, bug reports, ideas, translations, testing on your devices — every contribution is welcome.<br>
+  Pick any project below and open an issue or a pull request.
+</p>
+
 ### 🏆 Projects I'm proud of
 
 - **[KrinikCam](https://github.com/MikalaiKryvusha/KrinikCam)** — a mobile OBS alternative for multi-streaming to YouTube, Instagram and more: layers, multiple sources, built-in or external cameras.
@@ -78,6 +84,12 @@
   <b>Николай Кривуша</b> — Минск, Беларусь<br>
   Основал <a href="https://ndim-space.web.app">NDim Space</a> · ISTQB QA Engineer (7+ лет)<br>
   <i>Инженер · DIY-энтузиаст · Философ · Автор · Лучник · Активист здорового образа жизни</i>
+</p>
+
+<p align="center">
+  <img src="assets/contribute-ru.svg" alt="Моим проектам нужна ваша помощь!"><br>
+  Pull request'ы, баг-репорты, идеи, переводы, проверка на ваших устройствах — рад любому вкладу.<br>
+  Выберите любой проект ниже и откройте issue или pull request.
 </p>
 
 ### 🏆 Проекты, которыми горжусь
