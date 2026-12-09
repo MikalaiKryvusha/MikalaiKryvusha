@@ -16,6 +16,7 @@
   <i>Engineer · DIY Hobbyist Enthusiast · Philosopher · Author · Archer · Healthy Lifestyle Activist</i>
 </p>
 
+<br>
 <p align="center">
   <img src="assets/contribute-en.svg" alt="My projects need your help!"><br>
   Pull requests, bug reports, ideas, translations, testing on your devices — every contribution is welcome.<br>
@@ -86,6 +87,7 @@
   <i>Инженер · DIY-энтузиаст · Философ · Автор · Лучник · Активист здорового образа жизни</i>
 </p>
 
+<br>
 <p align="center">
   <img src="assets/contribute-ru.svg" alt="Моим проектам нужна ваша помощь!"><br>
   Pull request'ы, баг-репорты, идеи, переводы, проверка на ваших устройствах — рад любому вкладу.<br>
