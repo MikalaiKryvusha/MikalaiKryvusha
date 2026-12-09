@@ -13,6 +13,7 @@
 
 ### 🏆 Projects I'm proud of
 
+- **[KrinikCam](https://github.com/MikalaiKryvusha/KrinikCam)** — a mobile OBS alternative for multi-streaming to YouTube, Instagram and more: layers, multiple sources, built-in or external cameras.
 - **[KAIF](https://github.com/MikalaiKryvusha/KAIF)** — Krinik AI Framework: a self-extracting methodology that turns any coding AI agent into a disciplined, autonomous, context-resilient teammate.
 - **[KCCP](https://github.com/MikalaiKryvusha/Krinik-Custom-CrossPoint)** — Krinik Custom CrossPoint: my custom firmware for the Xteink X4 Pro e-reader, built on CrossPoint Reader — screen calibration, clean grays, a picture viewer, smooth frontlight; made for myself, for my beloved mother and for the community, with contributions merged into the original CrossPoint.
 - **[KEINKT](https://github.com/MikalaiKryvusha/KEINKT)** — Krinik E-Ink Tools: measures how an e-ink screen really shows grays from phone photos and gives the reader a correction curve; one HTML file, works offline.
@@ -24,7 +25,6 @@
 - **[KAST](https://github.com/MikalaiKryvusha/KAST)** — KRINIK Artemis Streaming Tool: an Artemis (Moonlight for Android) fork for Apollo/Vibepollo that survives a temporary network loss instead of dropping the session.
 - **[KARMA](https://github.com/MikalaiKryvusha/KARMA)** — Krinik's KARMA: a psychological model for game AI agents.
 - **[NDim Space](https://github.com/MikalaiKryvusha/ndim)** — honest people matching by mathematical similarity in a multidimensional space of self-assessments.
-- **[KrinikCam](https://github.com/MikalaiKryvusha/KrinikCam)** — a mobile OBS alternative for multi-streaming to YouTube, Instagram and more: layers, multiple sources, built-in or external cameras.
 - **[KLAS](https://github.com/MikalaiKryvusha/KLAS)** — Krinik Local Agent System: a self-hosted AI ecosystem powered by local LLMs on a gaming GPU — autonomous agents plus a web dashboard.
 - **[KAGO](https://github.com/MikalaiKryvusha/KAGO)** — Krinik Automated GPU Orchestrator: automated NVIDIA GPU undervolting on Windows — four tested modes on desktop shortcuts: +9 % frames at full power, or +2 % frames at 50 W less, quieter and cooler; no third-party GUI.
 - **[KPOT](https://github.com/MikalaiKryvusha/KPOT)** — Krinik Photo Organizer Tool: chaos in, chronology out — a safety-first CLI that sorts a messy photo/video archive into a year/season library.
@@ -64,6 +64,7 @@
 
 ### 🏆 Проекты, которыми горжусь
 
+- **[KrinikCam](https://github.com/MikalaiKryvusha/KrinikCam)** — мобильная альтернатива OBS для мультистриминга на YouTube, Instagram и другие площадки: слои, несколько источников, встроенные и внешние камеры.
 - **[KAIF](https://github.com/MikalaiKryvusha/KAIF)** — Krinik AI Framework: самораспаковывающаяся методология, превращающая любого ИИ-агента для кодинга в дисциплинированного, автономного, устойчивого к потере контекста напарника.
 - **[KCCP](https://github.com/MikalaiKryvusha/Krinik-Custom-CrossPoint)** — Krinik Custom CrossPoint: своя прошивка для читалки Xteink X4 Pro на основе CrossPoint Reader — калибровка экрана, чистый серый, просмотр картинок, плавная подсветка; для себя, для любимой мамы и для сообщества, с вкладом, принятым в оригинальный CrossPoint.
 - **[KEINKT](https://github.com/MikalaiKryvusha/KEINKT)** — Krinik E-Ink Tools: по фото с телефона измеряет, как экран e-ink на самом деле показывает серое, и даёт читалке кривую поправки; один HTML-файл, работает без сети.
@@ -75,7 +76,6 @@
 - **[KAST](https://github.com/MikalaiKryvusha/KAST)** — KRINIK Artemis Streaming Tool: форк Artemis (Moonlight для Android) под Apollo/Vibepollo, который переживает временный обрыв сети, а не роняет сессию.
 - **[KARMA](https://github.com/MikalaiKryvusha/KARMA)** — Krinik's KARMA: психологическая модель для игровых ИИ-агентов.
 - **[NDim Space](https://github.com/MikalaiKryvusha/ndim)** — честный подбор похожих людей по математической близости в многомерном пространстве самооценок.
-- **[KrinikCam](https://github.com/MikalaiKryvusha/KrinikCam)** — мобильная альтернатива OBS для мультистриминга на YouTube, Instagram и другие площадки: слои, несколько источников, встроенные и внешние камеры.
 - **[KLAS](https://github.com/MikalaiKryvusha/KLAS)** — Krinik Local Agent System: самохостящаяся ИИ-экосистема на локальных LLM и игровой видеокарте — автономные агенты и веб-дашборд.
 - **[KAGO](https://github.com/MikalaiKryvusha/KAGO)** — Криника Автоматизированный ГПУ Оркестратор: автоматический андервольтинг видеокарты NVIDIA под Windows — четыре проверенных режима на ярлыках: +9 % кадров на полной мощности или +2 % кадров на 50 Вт меньше, тише и холоднее; без сторонних GUI.
 - **[KPOT](https://github.com/MikalaiKryvusha/KPOT)** — Krinik Photo Organizer Tool: на входе хаос, на выходе хронология — бережный CLI, раскладывающий фотовидеоархив в библиотеку по годам и сезонам.
