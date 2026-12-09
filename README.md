@@ -1,6 +1,11 @@
 <a name="english"></a>
 
-<h3 align="center">Mikalai Kryvusha 👋</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/name-en-dark.svg">
+    <img src="assets/name-en-light.svg" alt="Mikalai Kryvusha 👋">
+  </picture>
+</p>
 <p align="center"><b>aka KOT KRINIK · Кот Криник</b></p>
 
 <p align="center">
@@ -63,7 +68,12 @@
 
 <a name="russian"></a>
 
-<h3 align="center">Николай Кривуша 👋</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/name-ru-dark.svg">
+    <img src="assets/name-ru-light.svg" alt="Николай Кривуша 👋">
+  </picture>
+</p>
 <p align="center"><b>aka KOT KRINIK · Кот Криник</b></p>
 
 <p align="center">
