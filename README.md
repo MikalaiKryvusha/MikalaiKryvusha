@@ -1,10 +1,11 @@
 <a name="english"></a>
 
-<h3 align="center">Mikalai Kryvusha 👋</h3>
+<h3 align="center">Mikalai Kryvusha 👋
 <p align="center">
   <b>aka KOT KRINIK · Кот Криник</b>
   <br>&nbsp;
 </p>
+</h3>
 
 <p align="center">
   <a href="#english"><img src="https://img.shields.io/badge/English-2C7BE5?style=for-the-badge" alt="English"></a>
