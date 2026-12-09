@@ -1,10 +1,6 @@
 <a name="english"></a>
 
-<h3 align="center">Mikalai Kryvusha 👋</h3>
-<p align="center">
-  <b>aka KOT KRINIK · Кот Криник</b>
-  <br>&nbsp;
-</p>
+<h2 align="center">Mikalai Kryvusha 👋<br>aka KOT KRINIK · Кот Криник</h2>
 
 <p align="center">
   <a href="#english"><img src="https://img.shields.io/badge/English-2C7BE5?style=for-the-badge" alt="English"></a>
@@ -66,11 +62,7 @@
 
 <a name="russian"></a>
 
-<h3 align="center">Николай Кривуша 👋</h3>
-<p align="center">
-  <b>aka KOT KRINIK · Кот Криник</b>
-  <br>&nbsp;
-</p>
+<h2 align="center">Николай Кривуша 👋<br>aka KOT KRINIK · Кот Криник</h2>
 
 <p align="center">
   <a href="#english"><img src="https://img.shields.io/badge/English-2C7BE5?style=for-the-badge" alt="English"></a>
